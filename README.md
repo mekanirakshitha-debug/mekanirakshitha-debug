@@ -2,7 +2,7 @@
 Aspiring Data Science & AI Developer
 
 ## About Me
-. Currently learning Python and Data Science.
+-= Currently learning Python and Data Science.
 . Interested in Artificial Intelligence and Machine Learning.
 . Exploring new technologies.
 . Focoused on developing technical skills.
